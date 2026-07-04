@@ -1,0 +1,1 @@
+Recently, I worked on two common real-world scenarios while migrating legacy Parquet data to Delta Lake in Azure Databricks. These are problems that many data engineers encounter during data lake modernization projects.
